@@ -6,8 +6,8 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 1. Look at the previous commit messages in this repo. Find an example of a good commit message and a bad one. Quote the messages below, and explain why they are good or bad. 
 
-    *[your answer here]*
-
+    "Increased the clarity of question 4." good commit as it is descriptive enough so we understand what and where to look for the change.
+"Added file." bad commit as we don't know what to look at and all we know is that a file was added. Which file was added?
 2. Commit your answer
 
 3. Notice in the changes window there is now an option called "publish branch". Press that button, then when it finishes open the repository on Github.
