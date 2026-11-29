@@ -16,8 +16,8 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 4. Checkout main again, then create a new branch from main. Name this branch practice/[last name]
 5. Answer below based on whether you are working in a codespace or on your computer:
-    1. Where are you working on this file? _____
-    2. Is where you are working on this file a clone of the repo? Why or why not?
+    1. Where are you working on this file? In my Github codespace
+    2. Is where you are working on this file a clone of the repo? Why or why not? Yes it is a clone of the repository. This is because Github automatically clones the repository which allows me to work on the file and commit like a clone.
 6. Commit your answer to question 4.
 7. pull your practice/[first name] branch into this branch. (use either pull from in vscode or the command line.)
 
