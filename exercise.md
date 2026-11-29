@@ -36,7 +36,7 @@ __If you do, run "git config pull.rebase false" to use a merge, and then try aga
 7. After the pull, you should see your answer to question 1 in this document. 
 8. Go to the source control tab and open the graph section. You should see something that looks like this: ![git branch](assets/git_branch.png) 
    This shows the commits made in your practice/<first name> branch, which have now been added to your practice/<last name> branch. Why do you think git adds that history into a branch when merging? 
-    *Your answer*
+    I believe that git adds that history into a branch when merging is to keep a record of the code and how it changed. It also kind of like a timeline and allows you to find where the code begins to break.
 
 9.  Commit your answer to question 8, then push your branch.
 10. create a pull request from your branch to the main branch of your repo. (when choose the base branch, you will see two entries, one for [Your github name]/Programming-workflow-files, and one for ScoutingRobotics/Programming-workflow files. Make sure to choose your repository)
